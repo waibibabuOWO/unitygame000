@@ -1,0 +1,4 @@
+repository "飞机大战@l123h456@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
